@@ -1,3 +1,13 @@
+import Banner from "@/components/Banner";
+import FabricShowcase from "@/components/FabricShowcase";
+import WhyChooseUs from "@/components/WhyChooseUs";
+
 export default function Home() {
-  return <main className="flex-1 bg-white" />;
+  return (
+    <main className="flex-1 bg-white">
+      <Banner />
+      <FabricShowcase />
+      <WhyChooseUs />
+    </main>
+  );
 }

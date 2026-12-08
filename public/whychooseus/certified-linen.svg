@@ -2,17 +2,17 @@
   <!-- Folded linen stack -->
   <path
     d="M27 64h43a4 4 0 0 1 4 4v0a4 4 0 0 1-4 4H27a4 4 0 0 1-4-4v0a4 4 0 0 1 4-4Z"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="1"
   />
   <path
     d="M27 72h43a4 4 0 0 1 4 4v0a4 4 0 0 1-4 4H27a4 4 0 0 1-4-4v0a4 4 0 0 1 4-4Z"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="1"
   />
   <path
     d="M28 68h38M28 76h38"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="0.7"
     opacity="0.6"
   />
@@ -20,7 +20,7 @@
   <!-- Flax stems rising from the linen -->
   <path
     d="M31 64V34M38 64V26M46 64V29M54 64V25M62 64V32M69 64V39"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="1"
     stroke-linecap="round"
   />
@@ -28,11 +28,11 @@
   <!-- Leaves on stems -->
   <path
     d="M31 50c-3-1.5-5-4-5-7 2.5.5 4.5 3 5 7Zm15-6c3-1.5 5-4 5-7-2.5.5-4.5 3-5 7Zm8-9c-3-1.5-5-4-5-7 2.5.5 4.5 3 5 7Zm8 14c3-1.5 5-4 5-7-2.5.5-4.5 3-5 7Z"
-    fill="#183871"
+    fill="#86C061"
   />
 
   <!-- Flax blossoms -->
-  <g fill="#183871" transform="translate(38 24)">
+  <g fill="#86C061" transform="translate(38 24)">
     <circle cx="0" cy="-3.5" r="2.7" />
     <circle cx="3.33" cy="-1.08" r="2.7" />
     <circle cx="2.06" cy="2.83" r="2.7" />
@@ -40,7 +40,7 @@
     <circle cx="-3.33" cy="-1.08" r="2.7" />
     <circle cx="0" cy="0" r="1.25" fill="#ffffff" />
   </g>
-  <g fill="#183871" transform="translate(54 23)">
+  <g fill="#86C061" transform="translate(54 23)">
     <circle cx="0" cy="-3.8" r="2.9" />
     <circle cx="3.61" cy="-1.17" r="2.9" />
     <circle cx="2.23" cy="3.07" r="2.9" />
@@ -48,7 +48,7 @@
     <circle cx="-3.61" cy="-1.17" r="2.9" />
     <circle cx="0" cy="0" r="1.35" fill="#ffffff" />
   </g>
-  <g fill="#183871" transform="translate(62 31)">
+  <g fill="#86C061" transform="translate(62 31)">
     <circle cx="0" cy="-3.2" r="2.4" />
     <circle cx="3.04" cy="-0.99" r="2.4" />
     <circle cx="1.88" cy="2.59" r="2.4" />
@@ -57,11 +57,11 @@
     <circle cx="0" cy="0" r="1.1" fill="#ffffff" />
   </g>
 
-  <circle cx="31" cy="32" r="3.6" fill="#183871" />
+  <circle cx="31" cy="32" r="3.6" fill="#86C061" />
   <circle cx="31" cy="32" r="1.1" fill="#ffffff" />
-  <circle cx="46" cy="28" r="3.5" fill="#183871" />
+  <circle cx="46" cy="28" r="3.5" fill="#86C061" />
   <circle cx="46" cy="28" r="1.1" fill="#ffffff" />
-  <circle cx="69" cy="38" r="3.2" fill="#183871" />
+  <circle cx="69" cy="38" r="3.2" fill="#86C061" />
   <circle cx="69" cy="38" r="1" fill="#ffffff" />
 </svg>
 

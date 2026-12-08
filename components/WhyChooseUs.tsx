@@ -20,7 +20,7 @@ const FEATURES: FeatureItem[] = [
     iconClassName: "h-[72px] w-auto object-contain",
   },
   {
-    title: "Free Shipping",
+    title: "Shipping",
     description:
       "Every time you spend $150 or more, we provide complimentary delivery right to your doorstep.",
     iconSrc: "/whychooseus/free-shipping.svg",

@@ -2,24 +2,24 @@
   <!-- Main stem & branch -->
   <path
     d="M48 72c.5-13 2-25 4-38"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="1.35"
     stroke-linecap="round"
   />
   <path
     d="M49 56c-4-6-7-11-9-17"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="1.05"
     stroke-linecap="round"
   />
   <!-- Leaves -->
   <path
     d="M48.5 61c-5.5-2-9.5-6.5-10-12 4.8.8 8.8 5.2 10 12ZM49.5 57c5.5-2 9.5-6.5 10-12-4.8.8-8.8 5.2-10 12Z"
-    fill="#183871"
+    fill="#86C061"
   />
 
   <!-- 5-petal primary flax flower -->
-  <g fill="#183871" transform="translate(52 25)">
+  <g fill="#86C061" transform="translate(52 25)">
     <circle cx="0" cy="-6" r="4.5" />
     <circle cx="5.71" cy="-1.85" r="4.5" />
     <circle cx="3.53" cy="4.85" r="4.5" />
@@ -29,32 +29,32 @@
   </g>
 
   <!-- Smaller secondary blossom -->
-  <circle cx="39" cy="36" r="4.2" fill="#183871" opacity="0.9" />
+  <circle cx="39" cy="36" r="4.2" fill="#86C061" opacity="0.9" />
   <circle cx="39" cy="36" r="1.4" fill="#ffffff" />
 
   <!-- Soil base cradled in palm -->
   <path
     d="M40 73c3.5-2.5 9-2.5 13 0-4 2-9 2-13 0Z"
-    fill="#183871"
+    fill="#86C061"
   />
 
   <!-- Graceful open hand entering from right -->
   <path
     d="M89 63.5c-9.5 0-17 1.6-23 4.8-4.5 2.4-8.5 2.2-12 1.2"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="1.05"
     stroke-linecap="round"
   />
   <path
     d="M89 76c-10.5 0-19.5 3-30 4-8 .8-17 .2-27.5-1.8-4.5-.9-7-2.2-6.5-3.6.4-1.3 3.5-1.5 8-.7 6 1.1 12 1.4 18.5 1"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="1.05"
     stroke-linecap="round"
     stroke-linejoin="round"
   />
   <path
     d="M32 76.2c4.5.7 9 .9 13.5.5"
-    stroke="#183871"
+    stroke="#86C061"
     stroke-width="0.9"
     stroke-linecap="round"
   />

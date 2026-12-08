@@ -1,5 +1,6 @@
 import Banner from "@/components/Banner";
 import FabricShowcase from "@/components/FabricShowcase";
+import FabricCardsSection from "@/components/FabricCardsSection";
 import WhyChooseUs from "@/components/WhyChooseUs";
 
 export default function Home() {
@@ -7,6 +8,7 @@ export default function Home() {
     <main className="flex-1 bg-white">
       <Banner />
       <FabricShowcase />
+      <FabricCardsSection />
       <WhyChooseUs />
     </main>
   );

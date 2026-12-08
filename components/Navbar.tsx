@@ -19,6 +19,17 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [enquiryOpen, setEnquiryOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 16);
+    };
+
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   useEffect(() => {
     if (!enquiryOpen) return;
@@ -39,14 +50,24 @@ export default function Navbar() {
     setEnquiryOpen(true);
   };
 
+  const solidNav = scrolled || mobileMenuOpen;
+
   return (
     <>
-      <header className="sticky top-0 z-40 w-full border-b border-neutral-200/80 bg-white/95 backdrop-blur">
+      <header
+        className={`fixed top-0 left-0 right-0 z-40 w-full transition-colors duration-300 ${
+          solidNav
+            ? "border-b border-neutral-200/80 bg-white/95 backdrop-blur"
+            : "border-b border-transparent bg-transparent"
+        }`}
+      >
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           {/* Left side: Brand logo */}
           <Link
             href="/"
-            className="font-serif text-xl font-medium tracking-[0.14em] text-neutral-950 lowercase transition-opacity hover:opacity-80 sm:text-2xl"
+            className={`font-serif text-xl font-medium tracking-[0.14em] lowercase transition-colors duration-300 hover:opacity-80 sm:text-2xl ${
+              solidNav ? "text-neutral-950" : "text-white"
+            }`}
           >
             linen by mathew
           </Link>
@@ -58,7 +79,11 @@ export default function Navbar() {
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="text-sm font-medium text-neutral-600 transition-colors hover:text-neutral-950"
+                  className={`text-sm font-medium transition-colors duration-300 ${
+                    solidNav
+                      ? "text-neutral-600 hover:text-neutral-950"
+                      : "text-white/90 hover:text-white"
+                  }`}
                 >
                   {item.label}
                 </Link>
@@ -68,7 +93,11 @@ export default function Navbar() {
             <button
               type="button"
               onClick={openEnquiry}
-              className="hidden cursor-pointer rounded-full bg-neutral-900 px-4 py-1.5 text-sm font-medium text-white transition-colors hover:bg-neutral-700 md:inline-flex"
+              className={`hidden cursor-pointer rounded-full px-4 py-1.5 text-sm font-medium transition-colors duration-300 md:ml-4 md:inline-flex lg:ml-6 ${
+                solidNav
+                  ? "bg-neutral-900 text-white hover:bg-neutral-700"
+                  : "bg-white text-neutral-950 hover:bg-neutral-200"
+              }`}
             >
               Enquiry
             </button>
@@ -78,7 +107,11 @@ export default function Navbar() {
               onClick={() => setMobileMenuOpen((prev) => !prev)}
               aria-expanded={mobileMenuOpen}
               aria-label="Toggle navigation menu"
-              className="inline-flex items-center justify-center rounded-md p-2 text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-neutral-950 md:hidden"
+              className={`inline-flex items-center justify-center rounded-md p-2 transition-colors md:hidden ${
+                solidNav
+                  ? "text-neutral-700 hover:bg-neutral-100 hover:text-neutral-950"
+                  : "text-white hover:bg-white/10"
+              }`}
             >
               <svg
                 className="h-5 w-5"

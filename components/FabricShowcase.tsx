@@ -31,7 +31,7 @@ export default function FabricShowcase() {
     <section
       id="collections"
       aria-labelledby="fabrics-heading"
-      className="w-full bg-white py-16 sm:py-24"
+      className="w-full bg-white pt-16 pb-0 sm:pt-24 sm:pb-0"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-12">

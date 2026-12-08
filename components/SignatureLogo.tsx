@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef } from "react";
+import { useEffect, useRef } from "react";
 import { La_Belle_Aurore } from "next/font/google";
 
 const signatureFont = La_Belle_Aurore({
@@ -10,53 +10,65 @@ const signatureFont = La_Belle_Aurore({
 
 export default function SignatureLogo({ className }: { className?: string }) {
   const svgRef = useRef<SVGSVGElement | null>(null);
-  const stop1Ref = useRef<SVGStopElement | null>(null);
-  const stop2Ref = useRef<SVGStopElement | null>(null);
-  const gradId = useId();
+  const fillTextRef = useRef<SVGTextElement | null>(null);
 
   useEffect(() => {
-    const applyProgress = (clamped: number) => {
-      const stop1 = stop1Ref.current;
-      const stop2 = stop2Ref.current;
-      if (!stop1 || !stop2) return;
-
-      const feather = 10;
-      const p = clamped * (100 + feather);
-      const s1 = Math.max(0, Math.min(100, p - feather));
-      const s2 = Math.max(0, Math.min(100, p));
-      const s2Opacity = p > 100 ? Math.min(1, (p - 100) / feather) : 0;
-
-      stop1.setAttribute("offset", `${s1}%`);
-      stop2.setAttribute("offset", `${s2}%`);
-      stop2.setAttribute("stop-opacity", String(s2Opacity));
-    };
+    const fillEl = fillTextRef.current;
+    if (!fillEl) return;
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      applyProgress(1);
+      fillEl.style.clipPath = "inset(0 0% 0 0)";
       return;
     }
 
+    let current = 0;
+    let target = 0;
     let rafId = 0;
+    let last = performance.now();
 
-    const updateProgress = () => {
-      rafId = 0;
+    const readTarget = () => {
       const el = svgRef.current;
-      if (!el) return;
-
+      if (!el) return 0;
       const rect = el.getBoundingClientRect();
-      const start = window.innerHeight * 0.88;
-      const end = window.innerHeight * 0.36;
+      const start = window.innerHeight * 0.86;
+      const end = window.innerHeight * 0.34;
       const raw = (start - rect.top) / (start - end);
-      applyProgress(Math.min(1, Math.max(0, raw)));
+      return Math.min(1, Math.max(0, raw));
     };
 
-    const onScroll = () => {
-      if (!rafId) {
-        rafId = window.requestAnimationFrame(updateProgress);
+    const tick = (now: number) => {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      target = readTarget();
+      const factor = 1 - Math.exp(-dt / 0.14);
+      current += (target - current) * factor;
+
+      if (Math.abs(target - current) < 0.001) {
+        current = target;
+      }
+
+      const rightInset = ((1 - current) * 100).toFixed(2);
+      fillEl.style.clipPath = `inset(0 ${rightInset}% 0 0)`;
+
+      if (Math.abs(target - current) >= 0.001) {
+        rafId = window.requestAnimationFrame(tick);
+      } else {
+        rafId = 0;
       }
     };
 
-    rafId = window.requestAnimationFrame(updateProgress);
+    const onScroll = () => {
+      target = readTarget();
+      if (!rafId) {
+        last = performance.now();
+        rafId = window.requestAnimationFrame(tick);
+      }
+    };
+
+    target = readTarget();
+    current = target;
+    fillEl.style.clipPath = `inset(0 ${((1 - current) * 100).toFixed(2)}% 0 0)`;
+
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll, { passive: true });
 
@@ -76,23 +88,18 @@ export default function SignatureLogo({ className }: { className?: string }) {
       className={className}
       fill="none"
     >
-      <defs>
-        <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop ref={stop1Ref} offset="0%" stopColor="#0a0a0a" stopOpacity="1" />
-          <stop ref={stop2Ref} offset="0%" stopColor="#0a0a0a" stopOpacity="0" />
-        </linearGradient>
-      </defs>
-
-      <g transform="rotate(-18 250 380)">
+      <g transform="rotate(-12 250 60)">
         <text
-          x="16"
-          y="138"
-          textAnchor="start"
-          fill={`url(#${gradId})`}
+          ref={fillTextRef}
+          x="290"
+          y="128"
+          textAnchor="middle"
+          fill="#0a0a0a"
           fontSize="96"
           letterSpacing="0"
           wordSpacing="-18"
-          className={signatureFont.className}
+          style={{ clipPath: "inset(0 100% 0 0)" }}
+          className={`${signatureFont.className} will-change-[clip-path]`}
         >
           linen by mathew
         </text>

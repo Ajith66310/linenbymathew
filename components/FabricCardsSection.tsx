@@ -124,7 +124,7 @@ export default function FabricCardsSection() {
         <FabricCardRow heading="Linen" cards={LINEN_CARDS} />
 
         {/* Editorial feature between Linen and Cotton */}
-        <div className="grid grid-cols-1 gap-8 py-8 md:grid-cols-2 md:items-stretch md:gap-12 sm:py-12">
+        <div className="relative grid grid-cols-1 gap-8 py-8 md:grid-cols-2 md:items-stretch md:gap-12 sm:py-12">
           <div className="w-full overflow-hidden bg-neutral-100">
             <Image
               src={centerFeatureImage}
@@ -135,16 +135,47 @@ export default function FabricCardsSection() {
             />
           </div>
 
-          <div className="relative z-10 flex flex-col justify-between gap-8 py-2">
-            <div className="my-auto flex w-full max-w-xl items-center justify-start py-4 md:-ml-36 md:py-0 lg:-ml-48 lg:max-w-[44rem] xl:-ml-56">
-              <SignatureLogo className="h-auto w-full overflow-visible" />
+          {/* Floating signature centered above left image and right content */}
+          <div className="mx-auto flex w-full max-w-md items-center justify-center md:pointer-events-none md:absolute md:top-1/2 md:left-1/2 md:z-20 md:mx-0 md:w-[28rem] md:max-w-none md:-translate-x-1/2 md:-translate-y-1/2 lg:w-[34rem]">
+            <SignatureLogo className="h-auto w-full overflow-visible" />
+          </div>
+
+          <div className="relative z-10 flex flex-col justify-between gap-6">
+            <h3 className="font-serif text-2xl font-medium tracking-tight text-neutral-950 sm:text-3xl">
+              The Story of Linen
+            </h3>
+            <div className="max-w-lg space-y-4 text-sm leading-relaxed text-neutral-600 sm:text-base">
+              <p>
+                Long before cotton or modern weaves existed, linen was spun from
+                the slender stalks of the flax plant. Early communities harvested
+                and retted flax by riverbanks more than thirty thousand years ago.
+              </p>
+              <p>
+                Across ancient Egypt and Mediterranean looms, linen was prized as
+                woven light—treasured by artisans for its cool touch in relentless
+                heat, quiet luster, and remarkable natural strength.
+              </p>
+              <p>
+                Through historic weaving towns in Flanders and Normandy, master
+                artisans refined flax into a slow, seasonal craft. Rain, sun, and
+                morning dew worked together to soften each stalk on open fields.
+              </p>
+              <p>
+                For generations, families passed down handwoven linen as lasting
+                heirlooms. Unlike delicate fabrics that wear thin, flax grows
+                stronger when damp and softer with every single wash.
+              </p>
+              <p>
+                Along India&apos;s humid coasts and sunlit plains, breathable natural
+                fibers have always shaped how people dress and live. Linen&apos;s airy
+                weave lets warmth escape effortlessly from dawn until dusk.
+              </p>
+              <p>
+                At linen by mathew, we carry that quiet heritage forward—pairing
+                pure European flax with Indian craftsmanship to create breathable
+                pieces made to stay with you for decades.
+              </p>
             </div>
-            <p className="max-w-lg text-sm leading-relaxed text-neutral-600 sm:text-base">
-              Crafted between European flax fields and Indian looms, every piece
-              balances breathable structure with an effortless, lived-in softness.
-              Whether tailored in pure linen or fine organic cotton, our
-              collections are made for calm, everyday living across every season.
-            </p>
           </div>
         </div>
 

@@ -1,13 +1,13 @@
 import Image, { type StaticImageData } from "next/image";
 import centerFeatureImage from "@/public/fabric-card-section/FabricCardsSection-center-img.png";
 import SignatureLogo from "@/components/SignatureLogo";
-import linenShirtsImage from "@/public/images/linen-shirts.jpg";
-import linenKurtasImage from "@/public/images/linen-kurtas.jpg";
-import linenTrousersImage from "@/public/images/linen-trousers.jpg";
+import linenShirtsImage from "@/public/linen-products/linen-shirt.jpg";
+import linenKurtasImage from "@/public/linen-products/linen-kurtas.jpg";
+import linenTrousersImage from "@/public/linen-products/linen-trousers.jpg";
 import linenLivingImage from "@/public/images/linen-living.jpg";
-import cottonImage from "@/public/images/cotton.jpg";
-import cottonLayersImage from "@/public/images/cotton-layers.jpg";
-import cottonWeaveImage from "@/public/images/cotton-weave.jpg";
+import cottonShirtsImage from "@/public/cotton-products/cotton-shirt.jpg";
+import cottonKurtasImage from "@/public/cotton-products/cotton-kurtas.jpg";
+import cottonTrousersImage from "@/public/cotton-products/cotton-trouser.jpg";
 import cottonLivingImage from "@/public/images/cotton-living.jpg";
 
 interface ProductCard {
@@ -46,26 +46,26 @@ const LINEN_CARDS: ProductCard[] = [
 
 const COTTON_CARDS: ProductCard[] = [
   {
-    title: "Organic Cotton Drape",
-    description: "Breathable, light-catching cotton essentials crafted for daily comfort.",
-    image: cottonImage,
-    alt: "Softly draped natural cream organic cotton fabric in morning light",
+    title: "Cotton Shirts",
+    description: "Relaxed organic cotton button-downs tailored for everyday comfort.",
+    image: cottonShirtsImage,
+    alt: "Relaxed organic cotton button-down shirt",
   },
   {
-    title: "Cotton Layered Weaves",
-    description: "Fine combed cotton layers with a gentle handfeel against the skin.",
-    image: cottonLayersImage,
-    alt: "Close-up of layered cream organic cotton folds",
+    title: "Cotton Kurtas",
+    description: "Mandarin-collar silhouettes with smooth weave and breathable ease.",
+    image: cottonKurtasImage,
+    alt: "Organic cotton mandarin-collar kurta",
   },
   {
-    title: "Matte Cotton Shirtings",
-    description: "Crisp, smooth-textured organic cotton woven for all-season wear.",
-    image: cottonWeaveImage,
-    alt: "Macro detail of fine matte organic cotton weave",
+    title: "Cotton Trousers",
+    description: "Easy-going pleated and drawstring cotton trousers for daily wear.",
+    image: cottonTrousersImage,
+    alt: "Relaxed organic cotton trousers",
   },
   {
-    title: "Cotton Home & Table",
-    description: "Neatly finished organic cotton table napkins and everyday home textiles.",
+    title: "Cotton Living",
+    description: "Soft percale throws, pillowcases, and table linens for calm spaces.",
     image: cottonLivingImage,
     alt: "Folded cream and sand cotton table and home textiles",
   },
@@ -136,7 +136,7 @@ export default function FabricCardsSection() {
           </div>
 
           <div className="relative z-10 flex flex-col justify-between gap-8 py-2">
-            <div className="my-auto flex w-full max-w-lg items-center justify-start py-4 md:-ml-36 md:py-0 lg:-ml-48 lg:max-w-2xl xl:-ml-56">
+            <div className="my-auto flex w-full max-w-xl items-center justify-start py-4 md:-ml-36 md:py-0 lg:-ml-48 lg:max-w-[44rem] xl:-ml-56">
               <SignatureLogo className="h-auto w-full overflow-visible" />
             </div>
             <p className="max-w-lg text-sm leading-relaxed text-neutral-600 sm:text-base">

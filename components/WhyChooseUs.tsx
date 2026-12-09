@@ -50,7 +50,7 @@ export default function WhyChooseUs() {
     <section
       id="about"
       aria-labelledby="why-heading"
-      className="w-full bg-white py-20 sm:py-28"
+      className="w-full bg-white pt-20 pb-28 sm:pt-28 sm:pb-36"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2

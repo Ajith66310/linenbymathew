@@ -4,11 +4,11 @@ import SignatureLogo from "@/components/SignatureLogo";
 import linenShirtsImage from "@/public/linen-products/linen-shirt.jpg";
 import linenKurtasImage from "@/public/linen-products/linen-kurtas.jpg";
 import linenTrousersImage from "@/public/linen-products/linen-trousers.jpg";
-import linenLivingImage from "@/public/images/linen-living.jpg";
+import linenLivingImage from "@/public/linen-products/linen-living.jpg";
 import cottonShirtsImage from "@/public/cotton-products/cotton-shirt.jpg";
 import cottonKurtasImage from "@/public/cotton-products/cotton-kurtas.jpg";
 import cottonTrousersImage from "@/public/cotton-products/cotton-trouser.jpg";
-import cottonLivingImage from "@/public/images/cotton-living.jpg";
+import cottonLivingImage from "@/public/cotton-products/cotton-living.jpg";
 
 interface ProductCard {
   title: string;
@@ -22,25 +22,25 @@ const LINEN_CARDS: ProductCard[] = [
     title: "Linen Shirts",
     description: "Relaxed pure Belgian linen button-downs tailored for warm days.",
     image: linenShirtsImage,
-    alt: "Tailored natural oatmeal linen shirt on a light oak hanger",
+    alt: "Natural oatmeal pure Belgian linen shirt on a warm wooden hanger against a matte grey studio wall",
   },
   {
     title: "Linen Kurtas",
     description: "Mandarin-collar silhouettes with natural wooden buttons and airy drape.",
     image: linenKurtasImage,
-    alt: "Folded ivory pure linen kurta on a sunlit limestone plinth",
+    alt: "Ivory pure Belgian linen mandarin-collar kurta on a warm wooden hanger against a matte grey studio wall",
   },
   {
     title: "Linen Trousers",
     description: "Easy-going pleated and drawstring linen trousers for everyday ease.",
     image: linenTrousersImage,
-    alt: "Sand-beige pure linen drawstring trousers draped over a white plinth",
+    alt: "Sand-beige pure Belgian linen trousers on a warm wooden clip hanger against a matte grey studio wall",
   },
   {
     title: "Linen Living",
     description: "Stonewashed throws, pillowcases, and table linens for calm spaces.",
     image: linenLivingImage,
-    alt: "Folded stonewashed linen throws, napkins, and dried flax stems",
+    alt: "Stonewashed oatmeal Belgian linen throw draped on a warm wooden hanger against a matte grey studio wall",
   },
 ];
 
@@ -49,25 +49,25 @@ const COTTON_CARDS: ProductCard[] = [
     title: "Cotton Shirts",
     description: "Relaxed organic cotton button-downs tailored for everyday comfort.",
     image: cottonShirtsImage,
-    alt: "Relaxed organic cotton button-down shirt",
+    alt: "Soft chambray-blue organic cotton shirt on a warm wooden hanger against a matte grey studio wall",
   },
   {
     title: "Cotton Kurtas",
     description: "Mandarin-collar silhouettes with smooth weave and breathable ease.",
     image: cottonKurtasImage,
-    alt: "Organic cotton mandarin-collar kurta",
+    alt: "Deep indigo organic cotton mandarin-collar kurta on a warm wooden hanger against a matte grey studio wall",
   },
   {
     title: "Cotton Trousers",
     description: "Easy-going pleated and drawstring cotton trousers for daily wear.",
     image: cottonTrousersImage,
-    alt: "Relaxed organic cotton trousers",
+    alt: "Deep indigo organic cotton trousers on a warm wooden clip hanger against a matte grey studio wall",
   },
   {
     title: "Cotton Living",
     description: "Soft percale throws, pillowcases, and table linens for calm spaces.",
     image: cottonLivingImage,
-    alt: "Folded cream and sand cotton table and home textiles",
+    alt: "Cream organic percale cotton throw draped on a warm wooden hanger against a matte grey studio wall",
   },
 ];
 

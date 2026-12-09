@@ -3,6 +3,7 @@ import Banner from "@/components/Banner";
 import FabricShowcase from "@/components/FabricShowcase";
 import FabricCardsSection from "@/components/FabricCardsSection";
 // import LinenCottonStory from "@/components/LinenCottonStory";
+import OfferBanner from "@/components/OfferBanner";
 import WhyChooseUs from "@/components/WhyChooseUs";
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
       <FabricCardsSection />
       {/* <EditorialQuote /> */}
       <WhyChooseUs />
+      <OfferBanner />
     </main>
   );
 }
